@@ -1,0 +1,134 @@
+{
+  "formatVersion": 1,
+  "title": "Heroux Family Thanksgiving 2026",
+  "author": "Mike Heroux",
+  "description": "Four puzzles for the Thanksgiving table, all about us.",
+  "license": "CC BY 4.0",
+  "puzzles": [
+    {
+      "title": "Branches of the Family Tree",
+      "subtitle": "Some names belong in more than one place. Only one fit works.",
+      "winMessage": "You know this family. Everybody's in the right place!",
+      "maxMistakes": 6,
+      "groups": [
+        {
+          "name": "Names that start with A",
+          "voice": "bass",
+          "words": ["Amy", "Andrew", "Annika", "Anthony"],
+          "details": "Amy is an Introne too, but the four A names are the only way to make this group."
+        },
+        {
+          "name": "Names that start with M",
+          "voice": "tenor",
+          "words": ["Maria", "Madeline", "Margaret", "Michael"],
+          "details": "Michael is an Introne as well, but with Maria, Madeline and Margaret he completes the Ms."
+        },
+        {
+          "name": "The Cox family",
+          "voice": "alto",
+          "words": ["Beth", "Charlotte", "Christopher", "Cora"],
+          "details": "Christopher, who everyone calls Kip."
+        },
+        {
+          "name": "The rest of the Introne family",
+          "voice": "soprano",
+          "words": ["David", "Paul", "Lydia", "Dominic"],
+          "details": "Amy and Michael are Intrones too, but they were already spoken for by their first letters."
+        }
+      ]
+    },
+    {
+      "title": "Whose Month Is It?",
+      "subtitle": "Sort the family by birthday month.",
+      "winMessage": "Cake for everybody!",
+      "maxMistakes": 6,
+      "groups": [
+        {
+          "name": "September birthdays",
+          "voice": "bass",
+          "words": ["Beth", "Nathan", "Madeline", "Annika"],
+          "details": "Beth and Nathan even share a birthday, five years apart."
+        },
+        {
+          "name": "December birthdays",
+          "voice": "tenor",
+          "words": ["Amy", "Maria", "Margaret", "Jared"],
+          "details": "Amy and Maria are one day apart. There's a littler December birthday at the table too."
+        },
+        {
+          "name": "January to March birthdays",
+          "voice": "alto",
+          "words": ["Cora", "Michael", "Paul", "Lydia"],
+          "details": "Cora and Michael are both January 2021 babies, born during COVID when hospitals were closed to visitors. This Michael is the young one, not Papa."
+        },
+        {
+          "name": "August, October or November birthdays",
+          "voice": "soprano",
+          "words": ["Andrew", "Dominic", "Anthony", "Mike"],
+          "details": "Mike's is in November. Dominic and Anthony are both October."
+        }
+      ]
+    },
+    {
+      "title": "Places That Matter to Us",
+      "subtitle": "Where we were born, where we live, and where two of us are having turkey.",
+      "winMessage": "Wherever we are, we're family. Happy Thanksgiving!",
+      "maxMistakes": 6,
+      "groups": [
+        {
+          "name": "Where kids/grandkids live now",
+          "voice": "bass",
+          "words": ["Owatonna", "Northfield", "Chanhassen", "Minneapolis"],
+          "details": "Amy and David's family are in Owatonna, Beth's in Northfield, Andrew, Annika and little Peter in Chanhassen, and Maria and Madeline in Minneapolis. Nathan is in St. Louis Park and Margaret in St. Cloud."
+        },
+        {
+          "name": "Where Mike and Susan's kids were born",
+          "voice": "tenor",
+          "words": ["Fort Collins", "Burnsville", "Hastings", "St. Cloud"],
+          "details": "Beth and Amy in Fort Collins, Colorado. Nathan in Burnsville. Maria and Madeline in Hastings. Andrew, Margaret, Peter and Anthony in St. Cloud."
+        },
+        {
+          "name": "Saint ___",
+          "voice": "alto",
+          "words": ["Paul", "Louis", "John", "Benedict"],
+          "details": "St. Paul, where Charlotte, Kip and little Peter were born. St. Louis Park, where Nathan lives. Saint John's, where Anthony goes to school. And Saint Benedict, right next door."
+        },
+        {
+          "name": "Thanksgiving in Helena, Montana",
+          "voice": "soprano",
+          "words": ["Big Peter", "David", "Grizzly", "Mountain goat"],
+          "details": "Peter Christopher and David are skipping the table in Collegeville to spend Thanksgiving together in Helena. The grizzly and the mountain goat are Montana locals who may or may not join them."
+        }
+      ]
+    },
+    {
+      "title": "Papa's World",
+      "subtitle": "How well do you know what Papa does all day?",
+      "winMessage": "You've been paying attention. Impressive!",
+      "groups": [
+        {
+          "name": "Cox family Nicknames",
+          "voice": "bass",
+          "words": ["Betsy Boo", "Char Bug", "Kipper Doo", "Cora Coconut"]
+        },
+        {
+          "name": "Apps Papa built for the family",
+          "voice": "tenor",
+          "words": ["Two of You", "Photo Stories", "Handbell", "Quartets of You"],
+          "details": "Including the one you're playing right now."
+        },
+        {
+          "name": "Places Papa has worked",
+          "voice": "alto",
+          "words": ["Cray", "Sandia", "Hyperion", "Saint John's"]
+        },
+        {
+          "name": "Alphabet soup from Papa's work",
+          "voice": "soprano",
+          "words": ["HPCG", "Trilinos", "E4S", "PESO"],
+          "details": "A benchmark, a software library, a software stack and a research project. Don't ask him to explain them all."
+        }
+      ]
+    }
+  ]
+}
