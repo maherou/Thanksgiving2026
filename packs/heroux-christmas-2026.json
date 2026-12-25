@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "title": "Heroux Family Christmas 2026",
+  "author": "Mike Heroux",
+  "description": "A family puzzle for Christmas Day 2026.",
+  "license": "CC BY 4.0",
+  "puzzles": [
+    {
+      "title": "Christmas Day 2026",
+      "subtitle": "Gatherings, a detour and a very unusual garden.",
+      "winMessage": "All sorted. Merry Christmas!",
+      "groups": [
+        {
+          "name": "Where the family gathers today",
+          "voice": "bass",
+          "words": ["LA", "Owatonna", "Northfield", "Chateau Heroux"]
+        },
+        {
+          "name": "Things with a hole in the middle",
+          "voice": "tenor",
+          "words": ["Wreath", "Bagel", "Life Saver", "Tire"],
+          "details": "Cheerios have a hole too, but they were needed in the garden."
+        },
+        {
+          "name": "What it takes to grow donuts",
+          "voice": "alto",
+          "words": ["Oreos", "Gummy worms", "Cheerios", "Pot"],
+          "details": "Crush the Oreos for dirt, add the worms and plant the Cheerios."
+        },
+        {
+          "name": "Airports Peter was in yesterday",
+          "voice": "soprano",
+          "words": ["HLN", "BTM", "SLC", "MSP"],
+          "details": "Helena, Butte, Salt Lake City and Minneapolis-St. Paul. Miss your flight in Helena and you get to see Butte too."
+        }
+      ]
+    }
+  ]
+}
