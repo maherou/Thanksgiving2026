@@ -11,7 +11,7 @@
       "winMessage": "All sorted. Merry Christmas!",
       "groups": [
         {
-          "name": "Where the family gathers today",
+          "name": "Four places family is gathering today",
           "voice": "bass",
           "words": ["LA", "Owatonna", "Northfield", "Chateau Heroux"]
         },
